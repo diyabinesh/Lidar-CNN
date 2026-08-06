@@ -86,9 +86,9 @@ A fully-convolutional architecture designed specifically for low-resource FPGA i
 
 ### 2. Q1.7 Fixed-Point Quantization
 * **Format**: 8-bit signed integer (1 sign bit, 7 fractional bits).
-* **Scale Factor**: $2^7 = 128$.
-* **Dynamic Range**: $[-1.0, +0.9921875] \implies [-128, +127]$.
-* **Scaling Equation**: $\text{int\_val} = \text{clamp}(\text{round}(\text{float\_val} \times 128), -128, 127)$.
+* **Scale Factor**: `$2^7 = 128$.`
+* **Dynamic Range**: `$[-1.0, +0.9921875] \implies [-128, +127]$.`
+* **Scaling Equation**: `$\text{int\_val} = \text{clamp}(\text{round}(\text{float\_val} \times 128), -128, 127)$.`
 
 ### 3. FPGA Convolution Engine (`conv.v`)
 * **Parallel Multipliers**: 9 parallel signed $8 \times 8 \to 16\text{-bit}$ multipliers executing simultaneously.
