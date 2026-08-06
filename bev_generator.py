@@ -3,7 +3,7 @@ import os
 
 
 # Folder containing all .bin files
-folder_path = r"C:\Users\madhu\Downloads\2011_09_26_drive_0002_sync\2011_09_26\2011_09_26_drive_0002_sync\velodyne_points\data"
+folder_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "kitti", "2011_09_26", "2011_09_26_drive_0002_sync", "velodyne_points", "data")
 
 # Output folder for BEV npy files
 output_folder = "BEV_npy"

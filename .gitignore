@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Caching and environments
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+env/
+venv/
+ENV/
+
+# Project specific directories
+data/
+BEV_npy/
+output/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini

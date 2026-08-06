@@ -276,7 +276,7 @@ def export_weights(model_path, output_dir="output", fmt="Q1.7"):
     print(f"  Avg quant error:  {avg_total_error:.6f}")
     print(f"  Max quant error:  {max_quant_error:.6f}")
     print(f"  Clipped values:   {num_clipped}")
-    print(f"\n  Files for Sanganidhi (RTL team):")
+    print(f"\n  Generated files :")
     print(f"    > {mem_path}")
     print(f"    > {hex_path}")
     print(f"{'='*60}\n")
